@@ -263,8 +263,8 @@ By default, the following configuration is used:
    # ...
    "navbar_start": ["navbar-logo"],
    "navbar_center": ["navbar-nav"],
-   "navbar_end": ["navbar-icon-links"],
-   "navbar_persistent": ["search-button"]
+   "navbar_end": ["theme-switcher", "navbar-icon-links"],
+   "navbar_persistent": ["search-button-field"]
    # ...
    }
 
